@@ -7,7 +7,7 @@
 ## 배경
 
 - 첫 화면을 만들기 전에 코드를 어떤 폴더 기준으로 나눌지 정해야 했다.
-- dorama에는 작품 목록, 별표, 플래너, 공유 링크처럼 서로 독립된 기능이 있다. 판단(정렬, 거르기, 링크 해석, 요일과 시간 계산)은 화면 컴포넌트가 아니라 모듈에 둔다는 규칙도 있다.
+- 이 서비스에는 작품 목록, 별표, 플래너, 공유 링크처럼 서로 독립된 기능이 있다. 판단(정렬, 거르기, 링크 해석, 요일과 시간 계산)은 화면 컴포넌트가 아니라 모듈에 둔다는 규칙도 있다.
 - FSD(Feature-Sliced Design)는 계층 이름으로 `app`, `pages`를 쓴다. Next.js도 `app`(App Router)과 `pages`(Pages Router)를 라우팅 폴더 이름으로 쓴다. `src/app`, `src/pages`에 두면 Next.js가 라우팅 폴더로 읽는다([Next.js 문서: src 폴더](https://nextjs.org/docs/app/api-reference/file-conventions/src-folder)).
 
 ## 판단 기준

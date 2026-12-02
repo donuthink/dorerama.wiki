@@ -2,7 +2,7 @@
 
 ## 한 일
 
-- superpowers 플러그인을 프로젝트 범위로 설치했다. superpowers 스킬과 dorama 규칙이 다를 때 따를 기준을 `CLAUDE.md`에 넣었다. TDD는 `model`, `lib`의 판단에만 쓰고, worktree를 만들지 않고, 커밋은 `kocommit:commit`으로 하고, 설계 문서와 계획은 커밋하지 않는 `.devdocs/`에 둔다.
+- superpowers 플러그인을 프로젝트 범위로 설치했다. superpowers 스킬과 프로젝트 규칙이 다를 때 따를 기준을 `CLAUDE.md`에 넣었다. TDD는 `model`, `lib`의 판단에만 쓰고, worktree를 만들지 않고, 커밋은 `kocommit:commit`으로 하고, 설계 문서와 계획은 커밋하지 않는 `.devdocs/`에 둔다.
 - 리뷰는 시점과 기준이 달라 나눠 쓴다. 계획을 실행하는 동안에는 superpowers 리뷰가 계획대로 만들었는지 보고, PR 전에는 `ponytail-review`와 `comment-reviewer`를 돌린다.
 - brainstorming → 설계 → 계획 → 직접 실행 순서로 판단 함수 두 개를 만들었다.
   - `groupByWeekday`: 한 분기의 작품을 월요일부터 요일별로 묶는다. 사용자가 이번 분기에 나오는 작품을 훑어보는 용도라 현재 시각과 관계없이 순서를 고정했다.
@@ -23,7 +23,7 @@
 1. **요청**: 체크리스트를 보고 다음 할 일을 파악해 달라고 했다.
    **응답**: 판단 모듈이 다음 작업이고, 그 전에 superpowers 도입을 정해야 한다고 정리했다.
 2. **요청**: superpowers를 설치했다고 알렸다.
-   **응답**: TDD, 커밋과 브랜치, 리뷰에서 dorama 규칙과 부딪히는 곳을 정리하고 `CLAUDE.md` 초안을 냈다.
+   **응답**: TDD, 커밋과 브랜치, 리뷰에서 프로젝트 규칙과 부딪히는 곳을 정리하고 `CLAUDE.md` 초안을 냈다.
 3. **요청**: superpowers 리뷰 스킬도 쓰자고 했다.
    **응답**: 리뷰 시점과 기준이 달라 겹치지 않는다고 보고, 계획 실행 중에만 쓰도록 규칙을 고쳤다.
 4. **요청**: 사용자는 이번 분기 작품을 훑어본다고 답했다.
