@@ -2,6 +2,7 @@
 
 ## 📝 작업 기록
 
+- [[2026-12-03 superpowers 도입과 요일 묶음 판단 모듈|log-2026-12-03-weekday-grouping]]
 - [[2026-12-03 작품 데이터 스키마와 가짜 데이터|log-2026-12-03-drama-schema]]
 - [[2026-12-03 FSD 폴더 구조와 Steiger 검사|log-2026-12-03-fsd-structure]]
 - [[2026-12-02 프로젝트 설정과 뼈대|log-2026-12-02-project-setup]]

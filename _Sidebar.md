@@ -4,7 +4,7 @@
 
 ## 📝 기록
 
-- [[작업 기록|log-2026-12-03-drama-schema]]
+- [[작업 기록|log-2026-12-03-weekday-grouping]]
 - [[📊 지표|metrics]]
 
 ## ⚖️ 결정
