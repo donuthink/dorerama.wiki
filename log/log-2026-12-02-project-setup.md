@@ -3,7 +3,7 @@
 ## 한 일
 
 - 기술 스택을 정했다. 프레임워크는 Next.js 정적 내보내기, 호스팅은 Cloudflare Workers다.
-- `CLAUDE.md`를 쓰기 전에 체크리스트를 만들고 에이전트, 스킬, 훅, 린트, 테스트, 데이터, 깃 규칙을 하나씩 정했다.
+- `CLAUDE.md`를 쓰기 전에 결정과 할 일 문서(처음 이름은 `CLAUDE.md` 준비 체크리스트)를 만들고 에이전트, 스킬, 훅, 린트, 테스트, 데이터, 깃 규칙을 하나씩 정했다.
 - 리뷰 에이전트 두 개(`ponytail-review`, `comment-reviewer`), Claude Code 권한 거부 목록, PR 템플릿, `CLAUDE.md`를 PR #1로 `develop`에 넣었다.
 - PR #1이 merge commit으로 머지되어 `develop`을 squash한 모양으로 다시 썼다. 파일 내용은 같다.
 - 프로젝트 뼈대를 PR #2로 올렸다. Next.js 16, Tailwind CSS 4, ESLint와 Prettier, import 정렬, Vitest, lefthook, CI, 파일 수정 후 린트를 돌리는 Claude 훅이 들어 있다. CI는 통과했다.
