@@ -2,6 +2,7 @@
 
 ## 📝 작업 기록
 
+- [[2026-12-03 작품 스키마의 한 줄 소개와 OTT|log-2026-12-03-ott-logline]]
 - [[2026-12-03 superpowers 도입과 요일 묶음 판단 모듈|log-2026-12-03-weekday-grouping]]
 - [[2026-12-03 작품 데이터 스키마와 가짜 데이터|log-2026-12-03-drama-schema]]
 - [[2026-12-03 FSD 폴더 구조와 Steiger 검사|log-2026-12-03-fsd-structure]]

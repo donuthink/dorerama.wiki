@@ -2,6 +2,7 @@
 
 ## ⚖️ 결정 기록(ADR)
 
+- [[ADR-0006 한 줄 소개는 직접 쓴다|adr-0006-own-logline]] · 채택
 - [[ADR-0005 작품 데이터 스키마|adr-0005-drama-schema]] · 채택
 - [[ADR-0004 FSD 폴더 구조|adr-0004-fsd-structure]] · 채택
 - [[ADR-0003 데이터 레포 분리|adr-0003-private-data-repo]] · 채택
