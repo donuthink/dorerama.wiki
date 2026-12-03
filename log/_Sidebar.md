@@ -2,6 +2,7 @@
 
 ## 📝 작업 기록
 
+- [[2026-12-03 첫 화면 디자인과 브랜딩|log-2026-12-03-branding-first-screen]]
 - [[2026-12-03 작품 스키마의 한 줄 소개와 OTT|log-2026-12-03-ott-logline]]
 - [[2026-12-03 superpowers 도입과 요일 묶음 판단 모듈|log-2026-12-03-weekday-grouping]]
 - [[2026-12-03 작품 데이터 스키마와 가짜 데이터|log-2026-12-03-drama-schema]]

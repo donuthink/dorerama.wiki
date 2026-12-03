@@ -4,7 +4,7 @@
 
 ## 📝 기록
 
-- [[작업 기록|log-2026-12-03-ott-logline]]
+- [[작업 기록|log-2026-12-03-branding-first-screen]]
 - [[📊 지표|metrics]]
 
 ## ⚖️ 결정
