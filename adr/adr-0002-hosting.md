@@ -5,7 +5,7 @@
 
 ## 배경
 
-- 사이트 주소는 `dorama.donuthink.com`이다. `donuthink.com`의 DNS는 Cloudflare에서 관리한다.
+- 사이트 주소는 `dorerama.donuthink.com`이다. `donuthink.com`의 DNS는 Cloudflare에서 관리한다.
 - Cloudflare에서 `donuthink.com` 전체에 AI 크롤러 정책(검색 허용, 학습 차단, 에이전트 허용)을 정해 두었다. 이 기능은 도메인 트래픽이 Cloudflare 프록시를 거쳐야 쓸 수 있다([Cloudflare 문서](https://developers.cloudflare.com/ai-crawl-control/get-started/)).
 - 프레임워크는 Next.js 정적 내보내기로 정했다([[ADR-0001 프레임워크|adr-0001-framework]]). 배포할 결과물은 정적 파일이다.
 
