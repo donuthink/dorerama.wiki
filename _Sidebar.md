@@ -9,4 +9,4 @@
 
 ## ⚖️ 결정
 
-- [[결정 기록(ADR)|adr-0008-deploy-flow]]
+- [[결정 기록(ADR)|adr-0009-data-publish]]
