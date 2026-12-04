@@ -11,7 +11,7 @@
   - AI 봇을 사이트 전체에서 막는 곳: NHK·NHK BS, TV도쿄, BS TV도쿄. MBS는 `/news/`만 막는다.
   - 드라마 페이지 실제 경로가 막힌 경로에 들어가는지, 이용 약관은 확인하지 않았다.
 - 공식 소개문을 한국어로 옮겨 한 줄 소개로 써도 되는지 다시 따져 보고, 해외 작품 정보 사이트 세 곳의 방식을 비교했다. 직접 쓴다는 결정을 유지했다.
-- 작품 스키마에 `logline`(한국어 한 줄 소개, 없으면 `null`)과 `ott`(`{ service, url }` 배열, 모르면 `null`) 필드를 추가했다([PR #7](https://github.com/donuthink/dorama/pull/7)).
+- 작품 스키마에 `logline`(한국어 한 줄 소개, 없으면 `null`)과 `ott`(`{ service, url }` 배열, 모르면 `null`) 필드를 추가했다([PR #7](https://github.com/donuthink/dorerama/commit/e403864)).
   - `service`는 `OTT_SERVICES`(`netflix`, `disney`, `tving`, `wavve`, `watcha`, `coupang`, `prime`) 중 하나다.
   - 빈 배열은 받지 않는다. 「국내 공개 없음」은 확인하기 어려워 모르는 것과 함께 `null`로 둔다.
   - 같은 서비스가 두 번 나오면 실패한다.
@@ -24,7 +24,7 @@
 
 | 저장소 | 커밋 | 내용 |
 |---|---|---|
-| dorama | [f4b6dc5](https://github.com/donuthink/dorama/commit/f4b6dc5) | 작품 스키마에 한 줄 소개와 OTT 필드 추가 (#7) |
+| dorama | [e403864](https://github.com/donuthink/dorerama/commit/e403864) | 작품 스키마에 한 줄 소개와 OTT 필드 추가 (#7) |
 
 ## 결정
 

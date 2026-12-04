@@ -30,7 +30,7 @@
 
 | 저장소 | 커밋 | 내용 |
 |---|---|---|
-| dorama | [4bb1b61](https://github.com/donuthink/dorama/commit/4bb1b61) | 서비스 이름 dorerama와 디자인 규칙 문서 추가 (#8) |
+| dorama | [39d6d09](https://github.com/donuthink/dorerama/commit/39d6d09) | 서비스 이름 dorerama와 디자인 규칙 문서 추가 (#8) |
 
 ## 프롬프트 로그
 

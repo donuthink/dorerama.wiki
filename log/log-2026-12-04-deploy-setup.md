@@ -16,8 +16,8 @@
   - checkout이 토큰을 `.git/config`에 남기지 않게 `persist-credentials: false`를 넣었다.
   - CI가 받은 데이터 레포 폴더를 타입 검사에서 빼도록 `tsconfig.json`의 `exclude`에 `dorerama-data`를 넣었다.
 - `comment-reviewer`의 제안대로 `_headers`에 Content-Type을 직접 정하는 이유 주석을 달고, `data-dir.ts` 주석 표현을 고쳤다.
-- `npm run lint`, `npm run lint:fsd`, `npm run format:check`, `npm run typecheck`, `npm test`(85개), `npm run build:mock`이 통과한 뒤 PR [#10](https://github.com/donuthink/dorerama/pull/10)을 `develop`으로, 데이터 레포 PR [#1](https://github.com/donuthink/dorerama-data/pull/1)을 `main`으로 올려 머지했다. `wrangler deploy --dry-run`은 돌리지 않았다.
-- 첫 미리보기 배포는 GitHub Actions 장애로 머지 뒤 14분이 지나서야 실행이 생겼다. 이렇게 실행이 생기지 않거나 배포가 실패했을 때 다시 돌릴 수 있도록 배포 워크플로에 수동 실행(`workflow_dispatch`)을 넣었다. `develop`에서 돌리면 미리보기, `main`에서 돌리면 본 사이트에 배포하고, 그 밖의 브랜치를 고르면 `develop` 코드를 미리보기에 배포한다. 이 동작을 matrix 위 주석으로 적었다. `ponytail-review`는 지적 없이 통과했고, 확인 명령 여섯 개가 통과한 뒤 PR [#11](https://github.com/donuthink/dorerama/pull/11)을 `develop`으로 올려 머지했다.
+- `npm run lint`, `npm run lint:fsd`, `npm run format:check`, `npm run typecheck`, `npm test`(85개), `npm run build:mock`이 통과한 뒤 PR [#10](https://github.com/donuthink/dorerama/commit/cc1b0a8)을 `develop`으로, 데이터 레포 PR [#1](https://github.com/donuthink/dorerama-data/pull/1)을 `main`으로 올려 머지했다. `wrangler deploy --dry-run`은 돌리지 않았다.
+- 첫 미리보기 배포는 GitHub Actions 장애로 머지 뒤 14분이 지나서야 실행이 생겼다. 이렇게 실행이 생기지 않거나 배포가 실패했을 때 다시 돌릴 수 있도록 배포 워크플로에 수동 실행(`workflow_dispatch`)을 넣었다. `develop`에서 돌리면 미리보기, `main`에서 돌리면 본 사이트에 배포하고, 그 밖의 브랜치를 고르면 `develop` 코드를 미리보기에 배포한다. 이 동작을 matrix 위 주석으로 적었다. `ponytail-review`는 지적 없이 통과했고, 확인 명령 여섯 개가 통과한 뒤 PR [#11](https://github.com/donuthink/dorerama/commit/58abda6)을 `develop`으로 올려 머지했다.
 - 첫 미리보기 배포가 성공했다. 로그에 권한 오류가 없었고, `curl`로 확인한 결과 `/icon`, `/apple-icon`, `/opengraph-image`는 `Content-Type: image/png`, 모든 경로에 `X-Robots-Tag: noindex`가 붙었으며 없는 경로는 404를 돌려줬다.
 - 미리보기에 Cloudflare Access를 걸었다. Zero Trust Free 요금제로 시작해 팀 이름을 `donuthink`로 정하고, `preview.dorerama.donuthink.com` 전체를 앱으로 등록했다. 정책 `owner only`는 이메일 하나만 허용하고, 로그인은 Cloudflare 계정으로 한다. 로그인하지 않으면 페이지, 이미지, 없는 경로 모두 Access 로그인 화면으로 넘어가는 것(302)을 `curl`로 확인했고, 계정으로 로그인하면 사이트가 열리는 것을 브라우저로 확인했다.
 
@@ -25,8 +25,8 @@
 
 | 저장소 | 커밋 | 내용 |
 |---|---|---|
-| dorerama | [858af4f](https://github.com/donuthink/dorerama/commit/858af4f) | Cloudflare Workers 배포 연결 (#10) |
-| dorerama | [9ab6e5b](https://github.com/donuthink/dorerama/commit/9ab6e5b) | 배포 워크플로에 수동 실행 추가 (#11) |
+| dorerama | [cc1b0a8](https://github.com/donuthink/dorerama/commit/cc1b0a8) | Cloudflare Workers 배포 연결 (#10) |
+| dorerama | [58abda6](https://github.com/donuthink/dorerama/commit/58abda6) | 배포 워크플로에 수동 실행 추가 (#11) |
 | dorerama-data | [bd93dae](https://github.com/donuthink/dorerama-data/commit/bd93dae) | 데이터 레포 뼈대 추가 |
 | dorerama-data | [fe831bb](https://github.com/donuthink/dorerama-data/commit/fe831bb) | 데이터 변경 시 사이트 배포 알림 추가 (#1) |
 

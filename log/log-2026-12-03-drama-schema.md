@@ -15,7 +15,7 @@
 
 | 저장소 | 커밋 | 내용 |
 |---|---|---|
-| dorama | [a1e6012](https://github.com/donuthink/dorama/commit/a1e6012) | feat: 작품 데이터 스키마와 가짜 데이터 추가 (#4) |
+| dorama | [60469df](https://github.com/donuthink/dorerama/commit/60469df) | feat: 작품 데이터 스키마와 가짜 데이터 추가 (#4) |
 
 ## 결정
 

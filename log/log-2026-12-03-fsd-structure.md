@@ -16,10 +16,10 @@
 
 | 저장소 | 커밋 | 내용 |
 |---|---|---|
-| dorama | [2ce2e5a](https://github.com/donuthink/dorama/commit/2ce2e5a) | FSD 구조로 폴더 이동 |
-| dorama | [52abbb4](https://github.com/donuthink/dorama/commit/52abbb4) | Steiger로 FSD 구조 검사 추가 |
-| dorama | [90378d9](https://github.com/donuthink/dorama/commit/90378d9) | CLAUDE.md 구현 규칙을 FSD 기준으로 변경 |
-| dorama | [PR #3](https://github.com/donuthink/dorama/pull/3) | FSD 폴더 구조와 Steiger 구조 검사 추가 (머지 전) |
+| dorama | 2ce2e5a | FSD 구조로 폴더 이동 |
+| dorama | 52abbb4 | Steiger로 FSD 구조 검사 추가 |
+| dorama | 90378d9 | CLAUDE.md 구현 규칙을 FSD 기준으로 변경 |
+| dorama | [PR #3](https://github.com/donuthink/dorerama/commit/417d726) | FSD 폴더 구조와 Steiger 구조 검사 추가 (머지 전) |
 
 ## 결정
 

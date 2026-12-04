@@ -15,8 +15,8 @@
 
 | 저장소 | 커밋 | 내용 |
 |---|---|---|
-| dorama | [32ee4c6](https://github.com/donuthink/dorama/commit/32ee4c6) | superpowers 플러그인 활성화와 규칙 우선순위 추가 (#5) |
-| dorama | [f97c875](https://github.com/donuthink/dorama/commit/f97c875) | 분기 목록 요일 묶음과 심야 시각 변환 추가 (#6) |
+| dorama | [ec9cb2e](https://github.com/donuthink/dorerama/commit/ec9cb2e) | superpowers 플러그인 활성화와 규칙 우선순위 추가 (#5) |
+| dorama | [25aea07](https://github.com/donuthink/dorerama/commit/25aea07) | 분기 목록 요일 묶음과 심야 시각 변환 추가 (#6) |
 
 ## 프롬프트 로그
 

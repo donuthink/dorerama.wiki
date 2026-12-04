@@ -21,13 +21,13 @@
   - 밝은 테마 값이 두 벌이던 것은 해결 방법을 `ponytail-review`에 다시 물었다. `light-dark()`, 주석만 달기, 스크립트로 시스템 테마 풀기를 비교한 뒤, 빌드 CSS가 바이트 단위로 같아지는 Tailwind `@custom-variant` 안을 골랐다.
   - 밖에서 안 쓰는 `entities/drama` 내보내기를 지우고, 전체 편수를 한 곳에서만 세게 했다.
 - `comment-reviewer`로 주석을 검토하고, 작업 메모 주석과 위치가 틀린 주석을 고쳤다. 실제 배우 이름이던 출연자 예시와 가짜 데이터의 이름을 가상 이름으로 바꿨다.
-- `npm run lint`, `npm run lint:fsd`, `npm run format:check`, `npm run typecheck`, `npm test`(85개), `npm run build`가 통과한 뒤 PR [#9](https://github.com/donuthink/dorama/pull/9)를 `develop`으로 올리고 스쿼시 머지했다. 스크린 리더와 접근성 검사 도구로는 확인하지 않았다.
+- `npm run lint`, `npm run lint:fsd`, `npm run format:check`, `npm run typecheck`, `npm test`(85개), `npm run build`가 통과한 뒤 PR [#9](https://github.com/donuthink/dorerama/commit/4b66d49)를 `develop`으로 올리고 스쿼시 머지했다. 스크린 리더와 접근성 검사 도구로는 확인하지 않았다.
 
 ## 관련 커밋
 
 | 저장소 | 커밋 | 내용 |
 |---|---|---|
-| dorama | [5b617f5](https://github.com/donuthink/dorama/commit/5b617f5) | 첫 화면 추가 (#9) |
+| dorama | [4b66d49](https://github.com/donuthink/dorerama/commit/4b66d49) | 첫 화면 추가 (#9) |
 
 ## 결정
 

@@ -14,8 +14,8 @@
 
 | 저장소 | 커밋 | 내용 |
 |---|---|---|
-| dorama | [cfaed91](https://github.com/donuthink/dorama/commit/cfaed91) | Claude Code 작업 규칙과 리뷰 도구 추가 (#1) |
-| dorama | [PR #2](https://github.com/donuthink/dorama/pull/2) | Next.js 프로젝트 뼈대와 개발 도구 설정 (머지 전) |
+| dorama | [935c7d3](https://github.com/donuthink/dorerama/commit/935c7d3) | Claude Code 작업 규칙과 리뷰 도구 추가 (#1) |
+| dorama | [PR #2](https://github.com/donuthink/dorerama/commit/908b5f9) | Next.js 프로젝트 뼈대와 개발 도구 설정 (머지 전) |
 
 ## 결정
 
