@@ -2,6 +2,7 @@
 
 - 상태: 채택
 - 날짜: 2026-12-02
+- 일부 대체: [[ADR-0009 검사를 통과한 데이터만 배포한다|adr-0009-data-publish]]
 
 ## 배경
 
@@ -27,7 +28,7 @@
 - 사이트 코드는 공개 레포 `donuthink/dorama`, 데이터와 수집 스크립트는 비공개 레포 `donuthink/dorama-data`에 둔다. 변경 주기가 다른 두 가지를 레포 단위로 나눈다. 데이터 레포는 소유하지 않은 원본 데이터를 모아 둔 곳이라 공개할 대상이 아니므로 비공개로 둔다.
 - 데이터 스키마는 코드 레포에 둔다. 데이터를 읽는 쪽이 코드이므로 형식의 기준도 코드에 둔다. 데이터 레포 PR은 코드 레포를 함께 받아 그 스키마로 검사한다.
 - 코드 레포 CI는 데이터 레포 읽기 전용 fine-grained 토큰으로 데이터를 받는다. Actions의 기본 토큰(`GITHUB_TOKEN`)은 워크플로가 있는 레포에만 권한이 있다([GitHub 문서](https://docs.github.com/en/actions/concepts/security/github_token)). fine-grained 토큰은 특정 레포와 Contents 읽기 권한으로 좁힐 수 있다([GitHub 문서](https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/managing-your-personal-access-tokens)).
-- 데이터 레포 `main`에 머지되면 코드 레포의 배포 워크플로를 `repository_dispatch` 이벤트로 호출한다. 이 이벤트는 GitHub API로 워크플로를 실행할 수 있다([GitHub 문서](https://docs.github.com/en/actions/writing-workflows/choosing-when-your-workflow-runs/events-that-trigger-workflows#repository_dispatch)). 다른 레포의 워크플로에서 호출하는 방식은 문서에서 예시를 확인하지 못했고, 설정할 때 확인한다.
+- 데이터 레포 `main`에 머지되면 코드 레포의 배포 워크플로를 `repository_dispatch` 이벤트로 호출한다. 이 이벤트는 GitHub API로 워크플로를 실행할 수 있다([GitHub 문서](https://docs.github.com/en/actions/writing-workflows/choosing-when-your-workflow-runs/events-that-trigger-workflows#repository_dispatch)). 다른 레포의 워크플로에서 호출하는 방식은 문서에서 예시를 확인하지 못했고, 설정할 때 확인한다. ([[ADR-0009 검사를 통과한 데이터만 배포한다|adr-0009-data-publish]]로 바뀜)
 - 로컬 개발에서는 데이터 레포를 `../dorama-data`에 나란히 클론하고, 경로는 환경 변수로 바꿀 수 있게 한다.
 
 ## 검토한 대안
