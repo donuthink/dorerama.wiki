@@ -2,6 +2,7 @@
 
 ## ⚖️ 결정 기록(ADR)
 
+- [[ADR-0008 배포 흐름|adr-0008-deploy-flow]] · 채택
 - [[ADR-0007 UI 부품은 기본 HTML 요소로 만든다|adr-0007-native-ui]] · 채택
 - [[ADR-0006 한 줄 소개는 직접 쓴다|adr-0006-own-logline]] · 채택
 - [[ADR-0005 작품 데이터 스키마|adr-0005-drama-schema]] · 채택

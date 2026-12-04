@@ -4,9 +4,9 @@
 
 ## 📝 기록
 
-- [[작업 기록|log-2026-12-04-first-screen]]
+- [[작업 기록|log-2026-12-04-deploy-setup]]
 - [[📊 지표|metrics]]
 
 ## ⚖️ 결정
 
-- [[결정 기록(ADR)|adr-0007-native-ui]]
+- [[결정 기록(ADR)|adr-0008-deploy-flow]]
